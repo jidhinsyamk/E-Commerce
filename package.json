@@ -1,0 +1,28 @@
+{
+  "name": "ecommerce-monorepo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "npm run -w @ecommerce/api start:dev; npm run -w @ecommerce/web dev",
+    "build": "npm -w @ecommerce/api run build; npm -w @ecommerce/web run build",
+    "start": "npm -w @ecommerce/api run start:prod; npm -w @ecommerce/web start"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jidhinsyamk/E-Commerce.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/jidhinsyamk/E-Commerce/issues"
+  },
+  "homepage": "https://github.com/jidhinsyamk/E-Commerce#readme",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ]
+}
